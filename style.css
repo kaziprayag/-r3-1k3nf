@@ -1,0 +1,95 @@
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color:#333;
+    line-height: 1.6;
+}
+header{
+    background-color: #c23422;
+    color:rgb(255, 255, 255);
+    padding:40px 0;
+    
+    width:100%;
+  
+    
+}
+.logo{
+    float:left;
+    font-size :24px;
+    font-weight: bold;
+    padding-left: 30px;
+
+}
+nav {
+    float: right;
+    padding-right: 30px;
+}
+nav a{
+    color:white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+a:hover{
+    color:purple;
+}
+/*  Home Section starts here */
+#home{
+    background-image: url('https://images.unsplash.com/photo-1573074617613-fc8ef27eaa2f?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size:cover ;
+     height:400px;
+    
+     text-align: center;
+     color:#ffffff;
+     padding-top: 50px;
+
+}
+.container{
+    width:85%;
+    border: red;
+
+    
+}
+.section-title{
+    text-align: center;
+    padding:50px 0 20px 0;
+    color:#3b82f6;
+}
+
+#about-lab {
+    background-color: #ffffff;
+    padding: 60px 0;
+    clear: both;
+}
+.column{
+    float: left;
+
+}
+.side-img{
+float: left;
+width: 45%;
+}
+
+.side-img img{
+    width: 100%;
+    border-radius: 8px;
+    box-shadow:5px 5px 15px #ccc
+}
+.side-text{
+    float: right;
+    width:50%;
+    padding-top: 5%;
+}
+#foter{
+   
+    background-color: #000000;
+    color: white;
+    text-align:center;
+    padding: 20px;
+    clear: both;
+}
